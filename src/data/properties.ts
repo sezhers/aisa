@@ -534,6 +534,33 @@ export const properties: Property[] = [
       },
     },
   },
+  {
+    id: "ammende-villa",
+    image: "/images/ammende-villa.jpg",
+    bookingSlug: "ammende-villa-restaurant",
+    rating: "9.3",
+    reviewCount: 971,
+    amenities: ["parking"],
+    section: "more",
+    cta: "book",
+    t: {
+      et: {
+        title: "Villa Ammende",
+        description:
+          "Juugendstiilis villa-hotell ja restoran mere lähedal – suurepärane hommikusöök ja esinduslik õhkkond nõudlikumale külalisele.",
+      },
+      en: {
+        title: "Villa Ammende",
+        description:
+          "An Art Nouveau villa hotel and restaurant near the seafront – an excellent breakfast and an elegant atmosphere for guests who want something special.",
+      },
+      fi: {
+        title: "Villa Ammende",
+        description:
+          "Jugendtyylinen huvilahotelli ja ravintola lähellä merenrantaa – erinomainen aamiainen ja tyylikäs tunnelma vaativammalle vieraalle.",
+      },
+    },
+  },
 ];
 
 export function bySection(section: Section): Property[] {

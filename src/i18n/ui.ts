@@ -24,9 +24,9 @@ export const ui = {
       "Aisa tänav pakub täiuslikku tasakaalu vaikuse ja mugavuse vahel. Vaid 10-minutilise jalutuskäigu kaugusel asub Pärnu rand ja Tervise Paradiis, südalinna restoranid on aga vaid mugava jalutuskäigu kaugusel. See on ideaalne piirkond peredele ja rahu otsivatele puhkajatele.",
     sectionAisa: "Parimad majutused Aisa tänaval",
     sectionNearby: "Majutused Aisa tänava lähedal",
-    sectionMore: "Rohkem külaliskortereid Pärnus",
+    sectionMore: "Rohkem majutust Pärnus",
     sectionMoreText:
-      "Otsid midagi muud kui Aisa tänav? Need hinnatud külaliskorterid asuvad samuti Pärnu kesklinnas ja rannapiirkonnas.",
+      "Otsid midagi muud kui Aisa tänav? Need hinnatud külaliskorterid ja hotellid asuvad samuti Pärnu kesklinnas ja rannapiirkonnas.",
     navAisa: "Aisa tänav",
     navNearby: "Lähiümbrus",
     navMap: "Kaart",
@@ -79,7 +79,7 @@ export const ui = {
       },
       {
         q: "Kust leida soodsamat majutust Pärnus?",
-        a: "Kui otsid Aisa tänava korteritest soodsamat varianti, vaata meie \"Rohkem külaliskortereid Pärnus\" valikut – seal on erineva hinnaklassiga külaliskorterid üle kogu Pärnu kesklinna ja rannapiirkonna.",
+        a: "Kui otsid Aisa tänava korteritest soodsamat varianti, vaata meie \"Rohkem majutust Pärnus\" valikut – seal on erineva hinnaklassiga külaliskorterid ja hotellid üle kogu Pärnu kesklinna ja rannapiirkonna.",
       },
       {
         q: "Kas Aisa tänava korterid sobivad peredele ja lastega reisijatele?",
@@ -96,9 +96,9 @@ export const ui = {
       "Aisa Street strikes a perfect balance between quiet and convenience. Pärnu beach and the Tervise Paradiis water park are just a 10-minute walk away, while the restaurants of the city centre are an easy stroll away too. It's an ideal area for families and anyone seeking a relaxed holiday.",
     sectionAisa: "Best places to stay on Aisa Street",
     sectionNearby: "Places to stay near Aisa Street",
-    sectionMore: "More guest apartments in Pärnu",
+    sectionMore: "More places to stay in Pärnu",
     sectionMoreText:
-      "Looking for something beyond Aisa Street? These well-reviewed guest apartments are also located in central Pärnu and the beach district.",
+      "Looking for something beyond Aisa Street? These well-reviewed guest apartments and hotels are also located in central Pärnu and the beach district.",
     navAisa: "Aisa Street",
     navNearby: "Nearby",
     navMap: "Map",
@@ -151,7 +151,7 @@ export const ui = {
       },
       {
         q: "Where can I find more affordable accommodation in Pärnu?",
-        a: "If you're after something more budget-friendly than Aisa Street, check our \"More guest apartments in Pärnu\" section – it covers a range of price points across central Pärnu and the beach district.",
+        a: "If you're after something more budget-friendly than Aisa Street, check our \"More places to stay in Pärnu\" section – it covers a range of guest apartments, hotels, and price points across central Pärnu and the beach district.",
       },
       {
         q: "Are the Aisa Street apartments suitable for families with children?",
@@ -168,9 +168,9 @@ export const ui = {
       "Aisa-katu tarjoaa täydellisen tasapainon rauhan ja mukavuuden välillä. Pärnun ranta ja Tervise Paradiis -kylpylä ovat vain 10 minuutin kävelymatkan päässä, ja keskustan ravintolatkin ovat mukavan kävelymatkan päässä. Alue sopii erinomaisesti perheille ja rauhaa kaipaaville lomailijoille.",
     sectionAisa: "Parhaat majoitusvaihtoehdot Aisa-kadulla",
     sectionNearby: "Majoitusta Aisa-kadun läheltä",
-    sectionMore: "Lisää vierashuoneistoja Pärnussa",
+    sectionMore: "Lisää majoitusta Pärnussa",
     sectionMoreText:
-      "Etsitkö jotain muuta kuin Aisa-katua? Nämä arvostetut vierashuoneistot sijaitsevat niin ikään Pärnun keskustassa ja rantakaupunginosassa.",
+      "Etsitkö jotain muuta kuin Aisa-katua? Nämä arvostetut vierashuoneistot ja hotellit sijaitsevat niin ikään Pärnun keskustassa ja rantakaupunginosassa.",
     navAisa: "Aisa-katu",
     navNearby: "Lähialue",
     navMap: "Kartta",
@@ -223,7 +223,7 @@ export const ui = {
       },
       {
         q: "Mistä löytää edullisempaa majoitusta Pärnusta?",
-        a: "Jos etsit Aisa-katua edullisempaa vaihtoehtoa, tutustu \"Lisää vierashuoneistoja Pärnussa\" -osioon – sieltä löytyy eri hintaluokan huoneistoja ympäri Pärnun keskustaa ja rantakaupunginosaa.",
+        a: "Jos etsit Aisa-katua edullisempaa vaihtoehtoa, tutustu \"Lisää majoitusta Pärnussa\" -osioon – sieltä löytyy eri hintaluokan huoneistoja ja hotelleja ympäri Pärnun keskustaa ja rantakaupunginosaa.",
       },
       {
         q: "Sopivatko Aisa-kadun huoneistot perheille ja lapsille?",
