@@ -4,11 +4,24 @@ const AFFILIATE_ID = "1829086";
 
 export type Section = "aisa" | "nearby" | "more";
 
+export type Amenity =
+  | "parking"
+  | "kitchen"
+  | "balcony"
+  | "sauna"
+  | "hotTub"
+  | "garden"
+  | "aircon"
+  | "accessible";
+
 export interface Property {
   id: string;
   image: string;
   bookingSlug: string;
   rating?: string;
+  reviewCount?: number;
+  sizeM2?: number;
+  amenities?: Amenity[];
   section: Section;
   cta: "book" | "viewAvailability";
   t: Record<Locale, { title: string; description: string }>;
@@ -23,6 +36,10 @@ export const properties: Property[] = [
     id: "aisa-studio",
     image: "/images/aisa-studio.jpg",
     bookingSlug: "lovely-aisa-studio-in-parnu",
+    rating: "9.5",
+    reviewCount: 101,
+    sizeM2: 21,
+    amenities: ["balcony", "kitchen", "aircon"],
     section: "aisa",
     cta: "book",
     t: {
@@ -47,6 +64,10 @@ export const properties: Property[] = [
     id: "aisahome",
     image: "/images/aisahome.jpg",
     bookingSlug: "aisahome",
+    rating: "8.7",
+    reviewCount: 66,
+    sizeM2: 34,
+    amenities: ["parking", "kitchen", "balcony"],
     section: "aisa",
     cta: "book",
     t: {
@@ -71,6 +92,10 @@ export const properties: Property[] = [
     id: "aisa-deluxe",
     image: "/images/aisa-deluxe.jpg",
     bookingSlug: "397aisa",
+    rating: "9.5",
+    reviewCount: 34,
+    sizeM2: 25,
+    amenities: ["parking", "kitchen"],
     section: "aisa",
     cta: "book",
     t: {
@@ -88,6 +113,256 @@ export const properties: Property[] = [
         title: "Aisa 39 Deluxe Apartment",
         description:
           "Laadukkaat pintamateriaalit ja ylellisempi varustelu vaativammalle matkailijalle.",
+      },
+    },
+  },
+  {
+    id: "aisa-studioapartment",
+    image: "/images/aisa-studioapartment.jpg",
+    bookingSlug: "aisa-studioapartment",
+    rating: "8.4",
+    reviewCount: 51,
+    sizeM2: 23,
+    amenities: ["parking", "kitchen", "garden"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Aisa StudioApartment",
+        description:
+          "Aiaga stuudiokorter Aisa tänaval, mugava kööginurga ja tänavaparkimisega. Väga hea hinna ja asukoha suhe.",
+      },
+      en: {
+        title: "Aisa StudioApartment",
+        description:
+          "A studio apartment with a garden on Aisa Street, with a handy kitchenette and street parking. Great value for the location.",
+      },
+      fi: {
+        title: "Aisa StudioApartment",
+        description:
+          "Studiohuoneisto puutarhalla Aisa-kadulla, kätevä keittiönurkkaus ja katupysäköinti. Erinomainen hinta-sijaintisuhde.",
+      },
+    },
+  },
+  {
+    id: "luxury-villa-parnu",
+    image: "/images/luxury-villa-parnu.jpg",
+    bookingSlug: "luxury-villa-in-parnu-walking-distance-from-the-beach-and-city-centre",
+    rating: "9.5",
+    reviewCount: 12,
+    sizeM2: 213,
+    amenities: ["parking", "kitchen", "garden"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Luxury Villa Aisa tänaval",
+        description:
+          "Avar 3-magamistoaline villa Aisa tänaval, 2 vannitoaga ja oma aiaga. Sobib suurepäraselt mitme pere või sõpruskonna ühiseks puhkuseks.",
+      },
+      en: {
+        title: "Luxury Villa on Aisa Street",
+        description:
+          "A spacious 3-bedroom villa on Aisa Street with 2 bathrooms and its own garden. A great fit for multiple families or a group of friends travelling together.",
+      },
+      fi: {
+        title: "Luxury Villa Aisa-kadulla",
+        description:
+          "Avara 3 makuuhuoneen huvila Aisa-kadulla, 2 kylpyhuonetta ja oma puutarha. Sopii erinomaisesti useamman perheen tai kaveriporukan yhteiselle lomalle.",
+      },
+    },
+  },
+  {
+    id: "black-house-parnu",
+    image: "/images/black-house-parnu.jpg",
+    bookingSlug: "black-house-parnu",
+    rating: "9.6",
+    reviewCount: 20,
+    sizeM2: 209,
+    amenities: ["sauna", "hotTub", "kitchen", "garden"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Black House Pärnu",
+        description:
+          "Suur 7-magamistoaline puhkemaja Aisa tänaval, saunaga ja mullivanniga. Kaminaga elutuba, lauatennis ja jalgrattad külaliste jaoks.",
+      },
+      en: {
+        title: "Black House Pärnu",
+        description:
+          "A large 7-bedroom holiday home on Aisa Street with a sauna and a hot tub. Fireplace lounge, table tennis, and bicycles for guests.",
+      },
+      fi: {
+        title: "Black House Pärnu",
+        description:
+          "Suuri 7 makuuhuoneen lomatalo Aisa-kadulla, saunalla ja porealtaalla. Takkahuone, pöytätennis ja polkupyörät vieraiden käyttöön.",
+      },
+    },
+  },
+  {
+    id: "aisa-guest-apartment",
+    image: "/images/aisa-guest-apartment.jpg",
+    bookingSlug: "aisa-guest-apartment",
+    rating: "8.5",
+    reviewCount: 48,
+    sizeM2: 25,
+    amenities: ["parking", "kitchen", "balcony"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Aisa 39 Külaliskorter",
+        description:
+          "Vaikne korter Aisa 39 majas, rõdu ja tasuta parkimisega. Hubane valik rannast ja kesklinnast jalutuskäigu kaugusel.",
+      },
+      en: {
+        title: "Aisa 39 Guest Apartment",
+        description:
+          "A quiet apartment in the Aisa 39 building, with a balcony and free parking. A cosy choice within walking distance of the beach and centre.",
+      },
+      fi: {
+        title: "Aisa 39 -vierashuoneisto",
+        description:
+          "Rauhallinen huoneisto Aisa 39 -talossa, parveke ja ilmainen pysäköinti. Viihtyisä valinta kävelymatkan päässä rannasta ja keskustasta.",
+      },
+    },
+  },
+  {
+    id: "aisa-apartment-free-parking-parnu",
+    image: "/images/aisa-apartment-free-parking-parnu.jpg",
+    bookingSlug: "aisa-apartment-free-parking-parnu",
+    rating: "9.0",
+    reviewCount: 7,
+    amenities: ["parking", "balcony", "garden"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Aisa Apartment – Free Parking",
+        description:
+          "Kompaktne korter Aisa tänaval, rõdu ja aiavaatega. Tasuta eraparkla ja konditsioneer teevad peatumise mugavaks.",
+      },
+      en: {
+        title: "Aisa Apartment – Free Parking",
+        description:
+          "A compact apartment on Aisa Street, with a balcony and garden views. Free private parking and air conditioning make the stay easy.",
+      },
+      fi: {
+        title: "Aisa Apartment – Free Parking",
+        description:
+          "Kompakti huoneisto Aisa-kadulla, parveke ja puutarhanäkymät. Ilmainen oma pysäköinti ja ilmastointi helpottavat oleskelua.",
+      },
+    },
+  },
+  {
+    id: "rendixime-aisa-apartment",
+    image: "/images/rendixime-aisa-apartment.jpg",
+    bookingSlug: "aisa-apartment-free-parking",
+    rating: "9.3",
+    reviewCount: 102,
+    sizeM2: 32,
+    amenities: ["parking", "kitchen", "aircon"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Rendixime – Aisa Apartment",
+        description:
+          "Kõrgelt hinnatud (102 arvustust) korter Aisa tänaval, iseseisva sisseregistreerimise ja hoovis asuva parkimiskohaga. Vaikne, kuid kesklinnale lähedane asukoht.",
+      },
+      en: {
+        title: "Rendixime – Aisa Apartment",
+        description:
+          "A highly-rated apartment (102 reviews) on Aisa Street, with self check-in and courtyard parking. A quiet spot still close to the centre.",
+      },
+      fi: {
+        title: "Rendixime – Aisa Apartment",
+        description:
+          "Korkeasti arvostettu huoneisto (102 arvostelua) Aisa-kadulla, itsenäinen sisäänkirjautuminen ja pysäköinti pihalla. Rauhallinen mutta lähellä keskustaa.",
+      },
+    },
+  },
+  {
+    id: "aisa-39-stuudiokorter",
+    image: "/images/aisa-39-stuudiokorter.jpg",
+    bookingSlug: "aisa-kulalistemaja",
+    rating: "9.1",
+    reviewCount: 48,
+    sizeM2: 41,
+    amenities: ["parking", "kitchen", "garden"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Aisa 39 Stuudiokorter",
+        description:
+          "Ruumikas 41 m² stuudiokorter Aisa 39 majas, tasuta parkimise ja kööginurgaga. Vaikne asukoht, rand ja kesklinn jalutuskäigu kaugusel.",
+      },
+      en: {
+        title: "Aisa 39 Studio Apartment",
+        description:
+          "A spacious 41 m² studio in the Aisa 39 building, with free parking and a kitchenette. A quiet spot, beach and centre both a walk away.",
+      },
+      fi: {
+        title: "Aisa 39 -studiohuoneisto",
+        description:
+          "Tilava 41 m² studio Aisa 39 -talossa, ilmainen pysäköinti ja keittiönurkkaus. Rauhallinen sijainti, ranta ja keskusta kävelymatkan päässä.",
+      },
+    },
+  },
+  {
+    id: "lovely-aisa-2-terraces",
+    image: "/images/lovely-aisa-2-terraces.jpg",
+    bookingSlug: "lovely-aisa-apartment-in-parnu-parnu",
+    rating: "9.7",
+    reviewCount: 127,
+    sizeM2: 29,
+    amenities: ["parking", "kitchen", "aircon", "balcony"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Lovely Aisa Apartment | 2 terrassi",
+        description:
+          "Üks kõrgeima hinnanguga (9.7) kortereid Aisa tänaval – kahe terrassi, täisvarustusega köögi ja konditsioneeriga.",
+      },
+      en: {
+        title: "Lovely Aisa Apartment | 2 Terraces",
+        description:
+          "One of the highest-rated apartments on Aisa Street (9.7) – two terraces, a fully equipped kitchen, and air conditioning.",
+      },
+      fi: {
+        title: "Lovely Aisa Apartment | 2 terassia",
+        description:
+          "Yksi Aisa-kadun korkeimmin arvostelluista huoneistoista (9.7) – kaksi terassia, täysin varusteltu keittiö ja ilmastointi.",
+      },
+    },
+  },
+  {
+    id: "aisa-street-apartments",
+    image: "/images/aisa-street-apartments.jpg",
+    bookingSlug: "aisa-daily-apartments",
+    rating: "8.1",
+    reviewCount: 454,
+    amenities: ["parking", "kitchen", "accessible", "balcony"],
+    section: "aisa",
+    cta: "book",
+    t: {
+      et: {
+        title: "Aisa Street Apartments",
+        description:
+          "Suur korterhoone Aisa tänaval liftiga, 454 arvustusega. Osad toad sobivad ka erivajadustega külalistele ja osal on rõdu.",
+      },
+      en: {
+        title: "Aisa Street Apartments",
+        description:
+          "A large apartment building on Aisa Street with a lift and 454 reviews. Some rooms are wheelchair-accessible, and some have a balcony.",
+      },
+      fi: {
+        title: "Aisa Street Apartments",
+        description:
+          "Suuri kerrostalo Aisa-kadulla hissillä ja 454 arvostelulla. Osa huoneista soveltuu myös pyörätuolin käyttäjille, ja osassa on parveke.",
       },
     },
   },
