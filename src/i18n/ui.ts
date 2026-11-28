@@ -4,8 +4,8 @@ export const defaultLocale: Locale = "et";
 
 export const localePath: Record<Locale, string> = {
   et: "/",
-  en: "/en/",
-  fi: "/fi/",
+  en: "/en",
+  fi: "/fi",
 };
 
 export const localeNames: Record<Locale, string> = {

@@ -8,6 +8,11 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://www.aisa.ee',
+  trailingSlash: 'never',
+
+  build: {
+    format: 'file'
+  },
 
   vite: {
     plugins: [tailwindcss()]
