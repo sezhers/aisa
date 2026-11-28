@@ -37,7 +37,7 @@ export const ui = {
     mapTitle: "Kaart: Aisa tänav ja Pärnu rannapiirkond",
     aboutTitle: "Aisa.ee portaalist",
     aboutText:
-      "Aisa.ee on sinu spetsialiseeritud teejuht Pärnu rannapiirkonna majutuse juurde. Meie fookus on kvaliteetsetel külaliskorteritel Aisa tänaval ja selle lähiümbruses.",
+      "Aisa.ee on sinu spetsialiseeritud teejuht Pärnu rannapiirkonna majutuse juurde. Meie fookus on kvaliteetsetel külaliskorteritel ja kodumajutustel Aisa tänaval ning selle lähiümbruses. Enamikul korteritest on tasuta parkimisvõimalus õue peal või maja vahetus läheduses, mis teeb piirkonna mugavaks ka autoga reisijatele. Aitame leida nii soodsa kui ka mõnusalt mugava majutuse Pärnus – olgu tegemist lühema linnapuhkuse või pikema suvituse broneerimisega.",
     aboutLocation: "Asukoht: Pärnu rannarajoon, Eesti.",
     infoTitle: "Kasulik teada",
     infoBeach: "Pärnu rand",
@@ -100,7 +100,7 @@ export const ui = {
     mapTitle: "Map: Aisa Street and Pärnu's beach district",
     aboutTitle: "About Aisa.ee",
     aboutText:
-      "Aisa.ee is your specialised guide to accommodation in Pärnu's beach district. We focus on quality guest apartments on Aisa Street and in the surrounding area.",
+      "Aisa.ee is your specialised guide to accommodation in Pärnu's beach district. We focus on quality guest apartments and homestays on Aisa Street and the surrounding area. Most apartments offer free parking in the yard or right next to the building, which makes the area convenient if you're travelling by car. Whether you're after a budget-friendly stay or something more comfortable, we help you find the right accommodation in Pärnu for a short city break or a longer summer holiday.",
     aboutLocation: "Location: Pärnu beach district, Estonia.",
     infoTitle: "Good to know",
     infoBeach: "Pärnu beach",
@@ -163,7 +163,7 @@ export const ui = {
     mapTitle: "Kartta: Aisa-katu ja Pärnun rantakaupunginosa",
     aboutTitle: "Tietoa Aisa.ee:stä",
     aboutText:
-      "Aisa.ee on erikoistunut oppaasi Pärnun rantakaupunginosan majoitukseen. Keskitymme laadukkaisiin vierashuoneistoihin Aisa-kadulla ja sen lähialueilla.",
+      "Aisa.ee on erikoistunut oppaasi Pärnun rantakaupunginosan majoitukseen. Keskitymme laadukkaisiin vierashuoneistoihin ja majataloihin Aisa-kadulla ja sen lähialueilla. Useimmissa huoneistoissa on maksuton pysäköinti pihalla tai aivan rakennuksen vieressä, mikä tekee alueesta kätevän myös autolla matkustaville. Autamme löytämään sopivan majoituksen Pärnusta – niin edullisemman kuin mukavammankin vaihtoehdon – olipa kyseessä lyhyt kaupunkiloma tai pidempi kesäloma.",
     aboutLocation: "Sijainti: Pärnun rantakaupunginosa, Viro.",
     infoTitle: "Hyvä tietää",
     infoBeach: "Pärnun ranta",

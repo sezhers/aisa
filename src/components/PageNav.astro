@@ -17,8 +17,8 @@ const items = [
 ];
 ---
 
-<nav aria-label={ui.navAisa} class="border-b border-gold-500/20 bg-sand-100/60">
-  <div class="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-5 py-3 text-sm">
+<nav aria-label={ui.navAisa} class="relative border-b border-gold-500/20 bg-sand-100/60">
+  <div class="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-5 py-3 text-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
     {
       items.map((item) => (
         <a
@@ -30,4 +30,5 @@ const items = [
       ))
     }
   </div>
+  <div class="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-sand-100 to-transparent sm:hidden"></div>
 </nav>
