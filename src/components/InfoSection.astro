@@ -10,7 +10,7 @@ const { locale } = Astro.props;
 const ui = t(locale);
 ---
 
-<section>
+<section id="kaart" class="scroll-mt-20">
   <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 lg:grid-cols-5">
     <div class="lg:col-span-3">
       <h2 class="text-2xl font-semibold text-navy-900 sm:text-3xl">{ui.mapTitle}</h2>

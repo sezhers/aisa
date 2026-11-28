@@ -10,7 +10,8 @@ const { locale } = Astro.props;
 
 <header class="sticky top-0 z-20 border-b border-gold-500/20 bg-sand-50/90 backdrop-blur">
   <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-    <a href={localePath[locale]} class="text-2xl font-semibold tracking-tight text-gold-600">
+    <a href={localePath[locale]} class="flex items-center gap-2 text-2xl font-semibold tracking-tight text-gold-600">
+      <img src="/favicon.svg" alt="" width="28" height="28" class="rounded-md" />
       Aisa<span class="text-navy-900">.ee</span>
     </a>
     <nav class="flex gap-1.5">

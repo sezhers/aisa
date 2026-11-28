@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Hero from "./Hero.astro";
+import PageNav from "./PageNav.astro";
 import PropertySection from "./PropertySection.astro";
 import InfoSection from "./InfoSection.astro";
 import FaqSection from "./FaqSection.astro";
@@ -18,11 +19,17 @@ const ui = t(locale);
 <Layout locale={locale} title={ui.siteTitle} description={ui.siteDescription}>
   <Hero locale={locale} />
 
-  <div id="aisa-tanaval">
-    <PropertySection title={ui.sectionAisa} properties={bySection("aisa")} locale={locale} />
-  </div>
+  <PageNav locale={locale} />
 
   <PropertySection
+    id="aisa-tanaval"
+    title={ui.sectionAisa}
+    properties={bySection("aisa")}
+    locale={locale}
+  />
+
+  <PropertySection
+    id="lahedal"
     title={ui.sectionNearby}
     properties={bySection("nearby")}
     locale={locale}
@@ -32,6 +39,7 @@ const ui = t(locale);
   <InfoSection locale={locale} />
 
   <PropertySection
+    id="rohkem"
     title={ui.sectionMore}
     text={ui.sectionMoreText}
     properties={bySection("more")}

@@ -1,0 +1,33 @@
+---
+import { t, type Locale } from "../i18n/ui";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = t(locale);
+
+const items = [
+  { href: "#aisa-tanaval", label: ui.navAisa },
+  { href: "#lahedal", label: ui.navNearby },
+  { href: "#kaart", label: ui.navMap },
+  { href: "#rohkem", label: ui.navMore },
+  { href: "#kkk", label: ui.navFaq },
+];
+---
+
+<nav aria-label={ui.navAisa} class="border-b border-gold-500/20 bg-sand-100/60">
+  <div class="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-5 py-3 text-sm">
+    {
+      items.map((item) => (
+        <a
+          href={item.href}
+          class="shrink-0 rounded-full px-3.5 py-1.5 font-medium text-navy-900/70 transition-colors hover:bg-gold-500/15 hover:text-navy-900"
+        >
+          {item.label}
+        </a>
+      ))
+    }
+  </div>
+</nav>
