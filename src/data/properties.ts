@@ -20,54 +20,6 @@ export function bookingUrl(slug: string, extraParams = ""): string {
 
 export const properties: Property[] = [
   {
-    id: "aisa-sauna",
-    image: "/images/aisa-sauna.jpg",
-    bookingSlug: "aisa-family-apartment-with-sauna",
-    section: "aisa",
-    cta: "book",
-    t: {
-      et: {
-        title: "Aisa Family Apartment with Sauna",
-        description:
-          "Haruldane leid – konditsioneeriga korteris on privaatne saun. Ideaalne valik peredele ja saunagurmaanidele.",
-      },
-      en: {
-        title: "Aisa Family Apartment with Sauna",
-        description:
-          "A rare find – this air-conditioned apartment comes with its own private sauna. An ideal choice for families and sauna lovers alike.",
-      },
-      fi: {
-        title: "Aisa Family Apartment with Sauna",
-        description:
-          "Harvinainen löytö – ilmastoidussa huoneistossa on oma yksityinen sauna. Ihanteellinen valinta perheille ja saunan ystäville.",
-      },
-    },
-  },
-  {
-    id: "aisa-beachside",
-    image: "/images/aisa-beachside.jpg",
-    bookingSlug: "aisa-39-holiday-apartment",
-    section: "aisa",
-    cta: "book",
-    t: {
-      et: {
-        title: "Beachside Apartment | Aisa 39",
-        description:
-          "Rõdu ja tasuta parkimisega korter populaarses Aisa 39 majas. Suurepärane asukoht ranna lähedal.",
-      },
-      en: {
-        title: "Beachside Apartment | Aisa 39",
-        description:
-          "An apartment with a balcony and free parking in the popular Aisa 39 building. A great location close to the beach.",
-      },
-      fi: {
-        title: "Beachside Apartment | Aisa 39",
-        description:
-          "Huoneisto parvekkeella ja ilmaisella pysäköinnillä suositussa Aisa 39 -talossa. Erinomainen sijainti lähellä rantaa.",
-      },
-    },
-  },
-  {
     id: "aisa-studio",
     image: "/images/aisa-studio.jpg",
     bookingSlug: "lovely-aisa-studio-in-parnu",
@@ -136,30 +88,6 @@ export const properties: Property[] = [
         title: "Aisa 39 Deluxe Apartment",
         description:
           "Laadukkaat pintamateriaalit ja ylellisempi varustelu vaativammalle matkailijalle.",
-      },
-    },
-  },
-  {
-    id: "aisa-37",
-    image: "/images/aisa-37.jpg",
-    bookingSlug: "aisa-studio37",
-    section: "aisa",
-    cta: "book",
-    t: {
-      et: {
-        title: "Aisa Studio 37",
-        description:
-          "Kompaktne ja stiilne saunaga stuudio, mis pakub parimat hinna ja kvaliteedi suhet.",
-      },
-      en: {
-        title: "Aisa Studio 37",
-        description:
-          "A compact, stylish studio with a sauna, offering excellent value for money.",
-      },
-      fi: {
-        title: "Aisa Studio 37",
-        description:
-          "Kompakti ja tyylikäs studio saunalla, erinomainen hinta-laatusuhde.",
       },
     },
   },
