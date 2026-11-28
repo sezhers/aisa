@@ -1,0 +1,49 @@
+---
+import { t, type Locale } from "../i18n/ui";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = t(locale);
+---
+
+<section>
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 lg:grid-cols-5">
+    <div class="lg:col-span-3">
+      <h2 class="text-2xl font-semibold text-navy-900 sm:text-3xl">{ui.mapTitle}</h2>
+      <div class="mt-6 overflow-hidden rounded-2xl shadow-sm ring-1 ring-navy-900/5">
+        <iframe
+          title={ui.mapTitle}
+          src="https://www.google.com/maps?q=Aisa+tänav,+Pärnu,+Estonia&output=embed"
+          class="h-80 w-full border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+    <div class="lg:col-span-2">
+      <h2 class="text-2xl font-semibold text-navy-900 sm:text-3xl">{ui.aboutTitle}</h2>
+      <p class="mt-4 text-navy-900/75">{ui.aboutText}</p>
+      <p class="mt-2 text-sm font-medium text-navy-900/60">{ui.aboutLocation}</p>
+
+      <h3 class="mt-8 text-sm font-semibold uppercase tracking-wide text-gold-600">{ui.infoTitle}</h3>
+      <dl class="mt-3 grid grid-cols-2 gap-y-3 text-sm">
+        <dt class="text-navy-900/60">{ui.infoBeach}</dt>
+        <dd class="font-medium text-navy-900">~800m</dd>
+        <dt class="text-navy-900/60">{ui.infoSpa}</dt>
+        <dd class="font-medium text-navy-900">~600m</dd>
+        <dt class="text-navy-900/60">{ui.infoCenter}</dt>
+        <dd class="font-medium text-navy-900">~1km</dd>
+        <dt class="text-navy-900/60">{ui.infoSeason}</dt>
+        <dd class="font-medium text-navy-900">{ui.infoSeasonValue}</dd>
+      </dl>
+
+      <div class="mt-8 rounded-2xl bg-white p-5 shadow-sm ring-1 ring-navy-900/5">
+        <h3 class="text-sm font-semibold text-gold-600">{ui.bookingTitle}</h3>
+        <p class="mt-2 text-sm leading-relaxed text-navy-900/70">{ui.bookingText}</p>
+      </div>
+    </div>
+  </div>
+</section>

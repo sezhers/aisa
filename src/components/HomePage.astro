@@ -1,0 +1,39 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "./Hero.astro";
+import PropertySection from "./PropertySection.astro";
+import InfoSection from "./InfoSection.astro";
+import { t, type Locale } from "../i18n/ui";
+import { bySection } from "../data/properties";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = t(locale);
+---
+
+<Layout locale={locale} title={ui.siteTitle} description={ui.siteDescription}>
+  <Hero locale={locale} />
+
+  <div id="aisa-tanaval">
+    <PropertySection title={ui.sectionAisa} properties={bySection("aisa")} locale={locale} />
+  </div>
+
+  <PropertySection
+    title={ui.sectionNearby}
+    properties={bySection("nearby")}
+    locale={locale}
+    tone="muted"
+  />
+
+  <InfoSection locale={locale} />
+
+  <PropertySection
+    title={ui.sectionMore}
+    text={ui.sectionMoreText}
+    properties={bySection("more")}
+    locale={locale}
+  />
+</Layout>

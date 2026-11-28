@@ -1,0 +1,25 @@
+---
+import PropertyCard from "./PropertyCard.astro";
+import type { Locale } from "../i18n/ui";
+import type { Property } from "../data/properties";
+
+interface Props {
+  title: string;
+  text?: string;
+  properties: Property[];
+  locale: Locale;
+  tone?: "light" | "muted";
+}
+
+const { title, text, properties, locale, tone = "light" } = Astro.props;
+---
+
+<section class={tone === "muted" ? "bg-sand-100/60" : ""}>
+  <div class="mx-auto max-w-6xl px-5 py-14">
+    <h2 class="text-2xl font-semibold text-navy-900 sm:text-3xl">{title}</h2>
+    {text && <p class="mt-2 max-w-2xl text-navy-900/70">{text}</p>}
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {properties.map((property) => <PropertyCard property={property} locale={locale} />)}
+    </div>
+  </div>
+</section>
