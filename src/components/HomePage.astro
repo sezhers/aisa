@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import Hero from "./Hero.astro";
 import PropertySection from "./PropertySection.astro";
 import InfoSection from "./InfoSection.astro";
+import FaqSection from "./FaqSection.astro";
 import { t, type Locale } from "../i18n/ui";
 import { bySection } from "../data/properties";
 
@@ -35,5 +36,8 @@ const ui = t(locale);
     text={ui.sectionMoreText}
     properties={bySection("more")}
     locale={locale}
+    tone="muted"
   />
+
+  <FaqSection locale={locale} />
 </Layout>

@@ -1,0 +1,41 @@
+---
+interface Props {
+  widgetId?: string;
+  ss?: string;
+  latitude?: number;
+  longitude?: number;
+  zoom?: number;
+  title?: string;
+}
+
+const {
+  widgetId = "c34e7910-7a26-4d6d-9d2e-7174f9397a04",
+  ss = "Pärnu, Pärnumaa, Estonia",
+  latitude = 58.385628,
+  longitude = 24.50338,
+  zoom = 9,
+  title = "Travel booking and search widget",
+} = Astro.props;
+
+const selector = `bookingAffiliateWidget_${widgetId}`;
+---
+
+<script src="https://www.booking.com/affiliate/prelanding_sdk" is:inline></script>
+<div id={selector} title={title}>&nbsp;</div>
+<script define:vars={{ selector, ss, latitude, longitude, zoom }} is:inline>
+  (function () {
+    new Booking.AffiliateWidget({
+      iframeSettings: {
+        selector: selector,
+        responsive: true,
+      },
+      widgetSettings: {
+        ss: ss,
+        latitude: latitude,
+        longitude: longitude,
+        zoom: zoom,
+        customMarkerTitle: "",
+      },
+    });
+  })();
+</script>

@@ -49,6 +49,29 @@ export const ui = {
     linkAdd: "Lisa oma majutus siia",
     linkSeo: "SEO teenused",
     footerRights: "Sinu eelistatud majutusjuht Pärnus. Kõik õigused kaitstud.",
+    faqTitle: "Korduma kippuvad küsimused",
+    faq: [
+      {
+        q: "Kas Aisa tänaval on ka hotell, mitte ainult külaliskorterid?",
+        a: "Aisa tänaval endal pakuvad majutust eelkõige kvaliteetsed külaliskorterid ja kodumajutused, mitte klassikalised hotellid. Kui eelistad hotellituba koos vastuvõtu ja hommikusöögiga, tasub vaadata lähikonna hotelle nagu Wasa Resort & Hotel või Spa Tervise Paradiis, mis jäävad vaid lühikese jalutuskäigu kaugusele.",
+      },
+      {
+        q: "Kui kaugel on Aisa tänav Pärnu rannast ja kesklinnast?",
+        a: "Aisa tänavalt jääb Pärnu rand umbes 800 meetri ja kesklinn umbes 1 kilomeetri kaugusele – mõlemad on mugavalt jala käidavad, autot ei ole vaja.",
+      },
+      {
+        q: "Millal tasub Pärnu majutus broneerida?",
+        a: "Suvehooajal (juuni–august) täituvad parimad külaliskorterid ja hotellid kiiresti, seega tasub broneerida vähemalt 1–2 kuud ette. Madalhooajal (september–mai) on valik suurem ja hinnad soodsamad.",
+      },
+      {
+        q: "Kust leida soodsamat majutust Pärnus?",
+        a: "Kui otsid Aisa tänava korteritest soodsamat varianti, vaata meie \"Rohkem külaliskortereid Pärnus\" valikut – seal on erineva hinnaklassiga külaliskorterid üle kogu Pärnu kesklinna ja rannapiirkonna.",
+      },
+      {
+        q: "Kas Aisa tänava korterid sobivad peredele ja lastega reisijatele?",
+        a: "Jah. Paljudes Aisa tänava korterites on eraldi magamistoad, täisvarustusega köök ja mõnel ka privaatne saun, mis teeb piirkonnast hea valiku just peredele. Tervise Paradiisi veepark on samuti käidava jalutuskäigu kaugusel.",
+      },
+    ],
   },
   en: {
     siteTitle: "Accommodation on Aisa Street, Pärnu | Best Guest Apartments & Homestays",
@@ -84,6 +107,29 @@ export const ui = {
     linkAdd: "List your property here",
     linkSeo: "SEO services",
     footerRights: "Your preferred accommodation guide in Pärnu. All rights reserved.",
+    faqTitle: "Frequently asked questions",
+    faq: [
+      {
+        q: "Is there a hotel on Aisa Street, or only apartments?",
+        a: "Aisa Street itself is mainly home to quality guest apartments and homestays rather than classic hotels. If you'd prefer a hotel room with reception and breakfast, nearby options like Wasa Resort & Hotel or Spa Tervise Paradiis are just a short walk away.",
+      },
+      {
+        q: "How far is Aisa Street from the beach and the city centre?",
+        a: "Pärnu beach is about 800 metres from Aisa Street, and the city centre is about 1 kilometre away – both are an easy walk, so you won't need a car.",
+      },
+      {
+        q: "When should I book accommodation in Pärnu?",
+        a: "During the summer season (June–August) the best guest apartments and hotels fill up fast, so book at least 1–2 months ahead. Outside summer, there's more availability and better prices.",
+      },
+      {
+        q: "Where can I find more affordable accommodation in Pärnu?",
+        a: "If you're after something more budget-friendly than Aisa Street, check our \"More guest apartments in Pärnu\" section – it covers a range of price points across central Pärnu and the beach district.",
+      },
+      {
+        q: "Are the Aisa Street apartments suitable for families with children?",
+        a: "Yes. Many apartments on Aisa Street have separate bedrooms, a fully equipped kitchen, and some even a private sauna, making the area a great choice for families. The Tervise Paradiis water park is also within walking distance.",
+      },
+    ],
   },
   fi: {
     siteTitle: "Majoitus Aisa-kadulla Pärnussa | Parhaat vierashuoneistot ja majatalot",
@@ -119,6 +165,29 @@ export const ui = {
     linkAdd: "Lisää oma majoituksesi",
     linkSeo: "SEO-palvelut",
     footerRights: "Suosikkisi majoitusopas Pärnussa. Kaikki oikeudet pidätetään.",
+    faqTitle: "Usein kysyttyä",
+    faq: [
+      {
+        q: "Onko Aisa-kadulla hotelli vai pelkästään huoneistoja?",
+        a: "Aisa-kadulla itsellään majoitus koostuu lähinnä laadukkaista vierashuoneistoista ja majataloista perinteisten hotellien sijaan. Jos haluat hotellihuoneen vastaanotolla ja aamiaisella, lähistöltä löytyy esimerkiksi Wasa Resort & Hotel tai Spa Tervise Paradiis, molemmat vain lyhyen kävelymatkan päässä.",
+      },
+      {
+        q: "Kuinka kaukana Aisa-katu on rannasta ja keskustasta?",
+        a: "Pärnun ranta on noin 800 metrin ja keskusta noin 1 kilometrin päässä Aisa-kadulta – molemmat kulkevat mukavasti kävellen, autoa ei tarvita.",
+      },
+      {
+        q: "Milloin majoitus Pärnussa kannattaa varata?",
+        a: "Kesäkaudella (kesäkuu–elokuu) parhaat vierashuoneistot ja hotellit täyttyvät nopeasti, joten varaa vähintään 1–2 kuukautta etukäteen. Kesän ulkopuolella valikoimaa on enemmän ja hinnat ovat edullisempia.",
+      },
+      {
+        q: "Mistä löytää edullisempaa majoitusta Pärnusta?",
+        a: "Jos etsit Aisa-katua edullisempaa vaihtoehtoa, tutustu \"Lisää vierashuoneistoja Pärnussa\" -osioon – sieltä löytyy eri hintaluokan huoneistoja ympäri Pärnun keskustaa ja rantakaupunginosaa.",
+      },
+      {
+        q: "Sopivatko Aisa-kadun huoneistot perheille ja lapsille?",
+        a: "Kyllä. Monessa Aisa-kadun huoneistossa on erilliset makuuhuoneet, täysin varusteltu keittiö ja joissakin jopa oma sauna, mikä tekee alueesta hyvän valinnan perheille. Myös Tervise Paradiis -vesipuisto on kävelymatkan päässä.",
+      },
+    ],
   },
 } as const;
 
