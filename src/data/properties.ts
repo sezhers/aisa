@@ -12,7 +12,9 @@ export type Amenity =
   | "hotTub"
   | "garden"
   | "aircon"
-  | "accessible";
+  | "accessible"
+  | "pool"
+  | "breakfast";
 
 export interface Property {
   id: string;
@@ -370,6 +372,9 @@ export const properties: Property[] = [
     id: "tervise-paradiis",
     image: "/images/tervise-paradiis.jpg",
     bookingSlug: "spa-tervise-paradiis",
+    rating: "8.7",
+    reviewCount: 3872,
+    amenities: ["pool", "sauna", "hotTub", "breakfast"],
     section: "nearby",
     cta: "viewAvailability",
     t: {
@@ -391,6 +396,9 @@ export const properties: Property[] = [
     id: "wasa-resort",
     image: "/images/wasa-resort.jpg",
     bookingSlug: "wasa-resort-apartments-amp-spa",
+    rating: "8.9",
+    reviewCount: 3552,
+    amenities: ["pool", "sauna", "hotTub", "accessible"],
     section: "nearby",
     cta: "viewAvailability",
     t: {
@@ -412,20 +420,27 @@ export const properties: Property[] = [
     id: "ranna-residents",
     image: "/images/ranna-residents.jpg",
     bookingSlug: "parnu-ranna-residents",
+    rating: "9.8",
+    reviewCount: 71,
+    sizeM2: 53,
+    amenities: ["parking", "kitchen", "balcony"],
     section: "nearby",
     cta: "viewAvailability",
     t: {
       et: {
         title: "Pärnu Ranna Residents",
-        description: "Modernsed korterid otse rannajoone lähedal. Ideaalne asukoht rannafännile.",
+        description:
+          "Üks parima hinnanguga (9.8) majutusi Pärnus – modernsed korterid otse rannajoone lähedal, tasuta parkimise ja täisvarustusega köögiga.",
       },
       en: {
         title: "Pärnu Ranna Residents",
-        description: "Modern apartments right by the shoreline. A perfect spot for beach lovers.",
+        description:
+          "One of the highest-rated stays in Pärnu (9.8) – modern apartments right by the shoreline, with free parking and a fully equipped kitchen.",
       },
       fi: {
         title: "Pärnu Ranna Residents",
-        description: "Moderneja huoneistoja aivan rantaviivan tuntumassa. Täydellinen paikka rannan ystäville.",
+        description:
+          "Yksi Pärnun korkeimmin arvostelluista majoituksista (9.8) – moderneja huoneistoja aivan rantaviivan tuntumassa, ilmainen pysäköinti ja täysin varusteltu keittiö.",
       },
     },
   },
@@ -433,20 +448,26 @@ export const properties: Property[] = [
     id: "bob-w-parnu",
     image: "/images/bob-w-parnu.webp",
     bookingSlug: "bob-w-parnu",
+    rating: "9.6",
+    reviewCount: 645,
+    amenities: ["breakfast", "kitchen", "balcony"],
     section: "more",
     cta: "book",
     t: {
       et: {
         title: "Bob W Pärnu",
-        description: "Moodne külaliskorter Pärnu kesklinnas, iseteenindusliku sisseregistreerimisega.",
+        description:
+          "Kõrgelt hinnatud (9.6, 645 arvustust) moodne külaliskorter Pärnu kesklinnas, iseteenindusliku sisseregistreerimise ja hommikusöögiga.",
       },
       en: {
         title: "Bob W Pärnu",
-        description: "A modern guest apartment in central Pärnu, with convenient self check-in.",
+        description:
+          "A highly-rated (9.6, 645 reviews) modern guest apartment in central Pärnu, with convenient self check-in and breakfast available.",
       },
       fi: {
         title: "Bob W Pärnu",
-        description: "Moderni vierashuoneisto Pärnun keskustassa, kätevällä itsepalvelu-sisäänkirjautumisella.",
+        description:
+          "Korkeasti arvosteltu (9.6, 645 arvostelua) moderni vierashuoneisto Pärnun keskustassa, itsepalvelu-sisäänkirjautuminen ja aamiainen saatavilla.",
       },
     },
   },
@@ -454,6 +475,9 @@ export const properties: Property[] = [
     id: "embrace-hotel-apartments",
     image: "/images/embrace-hotel-apartments.webp",
     bookingSlug: "embrace-questrooms-apartments",
+    rating: "7.7",
+    reviewCount: 309,
+    amenities: ["breakfast", "parking", "kitchen"],
     section: "more",
     cta: "book",
     t: {
@@ -475,20 +499,27 @@ export const properties: Property[] = [
     id: "joeveere-majutus",
     image: "/images/joeveere-majutus.webp",
     bookingSlug: "joeveere-majutus-parnu-linn",
+    rating: "9.9",
+    reviewCount: 39,
+    sizeM2: 80,
+    amenities: ["parking", "kitchen", "sauna", "garden"],
     section: "more",
     cta: "book",
     t: {
       et: {
         title: "Jõeveere majutus",
-        description: "Jõe ääres asuv privaatne majutus Pärnu lähedal, terrassi ja saunaga.",
+        description:
+          "Üks kõrgeima hinnanguga (9.9) majutusi piirkonnas – jõe ääres asuv privaatne 3-magamistoaline maja, terrassi ja saunaga.",
       },
       en: {
         title: "Jõeveere Accommodation",
-        description: "Private riverside accommodation close to Pärnu, with a terrace and sauna.",
+        description:
+          "One of the highest-rated stays in the area (9.9) – private riverside 3-bedroom accommodation close to Pärnu, with a terrace and sauna.",
       },
       fi: {
         title: "Jõeveere-majoitus",
-        description: "Yksityinen jokirannan majoitus lähellä Pärnua, terassilla ja saunalla.",
+        description:
+          "Yksi alueen korkeimmin arvostelluista majoituksista (9.9) – yksityinen 3 makuuhuoneen jokirannan majoitus lähellä Pärnua, terassilla ja saunalla.",
       },
     },
   },
@@ -496,6 +527,9 @@ export const properties: Property[] = [
     id: "suur-posti-apartments",
     image: "/images/suur-posti-apartments.webp",
     bookingSlug: "luxmega",
+    rating: "9.2",
+    reviewCount: 285,
+    amenities: ["parking", "kitchen"],
     section: "more",
     cta: "book",
     t: {
@@ -517,6 +551,9 @@ export const properties: Property[] = [
     id: "carolina-hotel",
     image: "/images/carolina-hotel.webp",
     bookingSlug: "carolina",
+    rating: "7.9",
+    reviewCount: 1424,
+    amenities: ["breakfast", "parking"],
     section: "more",
     cta: "book",
     t: {
